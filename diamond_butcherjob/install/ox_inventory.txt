@@ -1,0 +1,59 @@
+["raw_meat"] = {
+	label = "Raw Meat",
+	weight = 200,
+},
+["raw_chicken"] = {
+	label = "Raw Chicken",
+	weight = 100,
+},
+["processed_meat"] = {
+	label = "Processed Meat",
+	weight = 200,
+	stack = true,
+	close = true,
+	description = 'Freshly butchered and processed meat.'
+},
+["ground_beef"] = {
+	label = "Ground Beef",
+	weight = 200,
+	stack = true,
+	close = true,
+	description = 'Fresh from the meat grinder and ready to pack.'
+},
+["packed_groundbeef"] = {
+	label = "Ground Beef",
+	weight = 200,
+	stack = true,
+	close = true,
+	description = 'Freshly packed ground beef, ready to cook.'
+},
+["packaged_chicken"] = {
+	label = "Chicken fillet",
+	weight = 100,
+	stack = true,
+	close = true,
+	description = 'Freshly packed chicken, ready to cook.'
+},
+['plucked_chicken'] = {
+	label = 'Plucked Chicken',
+	weight = 100,
+	stack = true,
+	close = true,
+	description = 'Freshly plucked, ready to be gutted.'
+},
+['gutted_chicken'] = {
+	label = 'Gutted Chicken',
+	weight = 100,
+	stack = true,
+	close = true,
+	description = 'Freshly gutted chicken, ready to be chopped.'
+},
+['chopped_chicken'] = {
+	label = 'Chopped Chicken',
+	weight = 100,
+	stack = true,
+	close = true,
+	description = 'Freshly chopped chicken, ready to pack.'
+}
+
+NOTE: For images you have to provide your own. Canva's down during the making of this script so I wasn't able to provide the images.
